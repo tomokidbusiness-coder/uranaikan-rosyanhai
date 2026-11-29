@@ -302,3 +302,19 @@ main section{padding:56px 0}
 #flow .wrap{padding:6px 18px 30px;max-width:640px}
 .teacher-summary .profile > div:last-child{background:rgba(3,4,45,.55);border-radius:var(--radius);padding:10px 16px 20px}
 .card,.step,.teacher-card,.prose,.table,.others a,.info-list,.map,.btn{text-shadow:none}
+
+/* 特別風水鑑定(人気の鑑定内容の先頭) */
+.menu-top{margin-bottom:32px}
+
+/* 料金表:今のHPと同じ写真つきの白いカード */
+.price-list{display:grid;grid-template-columns:minmax(0,1fr);gap:30px;margin:24px 0}
+@media (min-width:546px){.price-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.price-card{background:#fff;border-radius:10px;padding:20px 20px 28px;text-align:center;box-shadow:5px 5px 0 rgba(0,0,0,.1);text-shadow:none}
+.price-card img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.price-card h3{color:#555;font-size:1.3rem;font-weight:500;margin-top:24px}
+.price-card p{color:#555;margin-top:8px}
+
+/* フッターのSNS(アイコンつき) */
+.sns-links{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-bottom:22px}
+.sns-links a{display:flex;align-items:center;gap:8px;border:1px solid #ccc;border-radius:999px;padding:10px 18px;text-decoration:none}
+.sns-icon{width:24px;height:24px;flex:none}
