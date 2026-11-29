@@ -314,7 +314,7 @@ main section{padding:56px 0}
 .price-card h3{color:#555;font-size:1.3rem;font-weight:500;margin-top:24px}
 .price-card p{color:#555;margin-top:8px}
 
-/* フッターのSNS(アイコンつき) */
-.sns-links{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-bottom:22px}
-.sns-links a{display:flex;align-items:center;gap:8px;border:1px solid #ccc;border-radius:999px;padding:10px 18px;text-decoration:none}
-.sns-icon{width:24px;height:24px;flex:none}
+/* フッターのSNS(今のHPと同じ丸いロゴ) */
+.sns-links{display:flex;justify-content:center;gap:32px;margin:8px 0 24px}
+.sns-links a{display:block}
+.sns-links img{width:72px;height:72px}
